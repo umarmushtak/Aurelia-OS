@@ -1,0 +1,8 @@
+# Ignore local commit helper so it doesn't get pushed
+commit-helper.ps1
+
+# Next.js build artifacts
+.next/
+
+# Dependency directories
+node_modules/
